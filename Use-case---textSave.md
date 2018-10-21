@@ -17,7 +17,7 @@ A user is authenticated.
 
 # UC2 Delete post.
 ## Preconditions
-A user is authenticated.
+A user is authenticated.  
 A user have already made a post.
 ## Main scenario
 1. Starts when a user have logged in to the system.
