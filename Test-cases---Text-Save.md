@@ -24,9 +24,10 @@
   
 ## Test case 1.3, Update post.
 ### Input:
-* Test case 1.1
+* Test case 1.2
 * Enter some text in textarea
 * Press "Save" button.
 ### Output:
 * A message with "Saved your data."
+* The date and time is updated.
 * The updated text is in textarea.
