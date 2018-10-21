@@ -31,3 +31,13 @@
 * A message with "Saved your data."
 * The date and time is updated.
 * The updated text is in textarea.
+  
+## Test case 1.4, XSS protection.
+### Input:
+* Test case 1.2
+* Enter `</textarea><script>alert('0wned!')` in Textarea
+* Press "Save" button.
+### Output:
+* A message with "Saved your data."
+* The updated text is in textarea.
+* No popup window with text `0wned!`
