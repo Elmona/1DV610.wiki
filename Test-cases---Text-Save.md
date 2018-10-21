@@ -14,7 +14,7 @@
 * A Textarea with date/time above.
 * Two buttons below Save/Delete.
   
-## Test case 1.2, Remove post.
+## Test case 1.3, Remove post.
 ### Input:
 * Test case 1.2
 * Press "Delete" button.
@@ -22,7 +22,7 @@
 * A message with "Deleted post."
 * The post is gone.
   
-## Test case 1.3, Update post.
+## Test case 1.4, Update post.
 ### Input:
 * Test case 1.2
 * Enter some text in textarea
@@ -32,7 +32,7 @@
 * The date and time is updated.
 * The updated text is in textarea.
   
-## Test case 1.4, XSS protection.
+## Test case 1.5, XSS protection.
 ### Input:
 * Test case 1.2
 * Enter `</textarea><script>alert('0wned!')` in Textarea
