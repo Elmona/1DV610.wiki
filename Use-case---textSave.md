@@ -23,3 +23,6 @@ A user have already made a post.
 1. Starts when a user have logged in to the system.
 2. User click delete button on a post.
 3. System remove the post and present at message to the user.
+## Alternate scenario
+1. A user tries to delete random posts with `curl`.
+2. The system presents a message to user that it did not work.
