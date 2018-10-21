@@ -46,6 +46,6 @@
 ### Input:
 * Test case 1.1
 * Copy `PHPSESSID` from browser.
-* User `curl` to send wonky data trying to delete/edit other posts.
+* Use `curl` to send wonky data trying to delete/edit other posts.
 ### Output:
 * A message presented with text `Nice try hacker!`
