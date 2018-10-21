@@ -2,7 +2,7 @@
 Editor: Emil Larsson
 
 ### Text saving component for the web.
-This application let you save posts on a webpage. This component is using the login part of the system and will use the username from that component.
+This application let you save posts on a webpage. This component is using the login part of the system and will use the username and login state.
 
 # UC1 New post.
 ## Preconditions
